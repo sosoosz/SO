@@ -42,6 +42,6 @@ END {
     print "Caracteres originais:", originais > "/dev/stderr"
     print "Caracteres finais:", finais > "/dev/stderr"
     print "Caracteres poupados:", poupados+0 > "/dev/stderr"
-    printf "Percehntagem de poupanca: %.2f%%\n", percentagem > "/dev/stderr"
+    printf "Percentagem de poupanca: %.2f%%\n", percentagem > "/dev/stderr"
 
 }' "$dicionario" "$ficheiro"
